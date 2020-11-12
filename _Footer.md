@@ -1,1 +1,1 @@
-![](C:\Users\joshu\Desktop\cronograma.jpg)
+![(C:\Users\joshu\Desktop\cronograma.jpg)]
