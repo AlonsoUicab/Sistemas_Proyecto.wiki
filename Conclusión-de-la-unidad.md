@@ -11,7 +11,7 @@ Considero la materia de "Sistemas II" como una gestión general de sistemas, pue
 Los puntos fuertes de la materia son:
 1. Planificar y controlar el proceso del análisis
 1. Diseño y operación del sistema dentro del presupuesto y tiempo estimado
-1. calidad y condiciones restantes convenidas
+1. Calidad y condiciones restantes convenidas
 
 
 ## Conclusión Luis Salomón:
