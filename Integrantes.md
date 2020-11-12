@@ -5,8 +5,8 @@ En este apartado describiremos un poco más sobre los integrantes de este proyec
 ## Alonso Martín Uicab Pino
 
 * **Edad:** 21 años.
-* **Ocupación:** Estudiante.
 * **Ciudad:** Campeche.
+* **Ocupación:** Estudiante.
 * **Fecha de Nacimiento:** 25/Febrero/1999
 * **Objetivos y Motivaciones:** Tener un trabajo estable y poder vivir establemente por mi propia cuenta.
 * **Un día normal en la vida de:** Levantarse, desayunar, tomar sus clases online, hacer tareas, almorzar, entretenerse para no estresarse y por último dormir.
@@ -15,7 +15,7 @@ En este apartado describiremos un poco más sobre los integrantes de este proyec
 
 * **Edad:** 21 años.
 * **Ciudad:** Campeche.
-* **Ocupación:**Estudiante.
+* **Ocupación** Estudiante.
 * **Fecha de Nacimiento:** 1/Marzo/1999
 * **Objetivos y Motivaciones:** Sacar el negocio familiar adelante.
 * **Un día normal en la vida de:** Levantarse, desayunar, tomar sus clases online, hacer tareas, almorzar, entretenerse para no estresarse y por último dormir.
