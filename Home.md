@@ -1,4 +1,3 @@
-![](![](https://media.discordapp.net/attachments/510327484395552771/776277062368493628/logoP.png?width=673&height=671))
 Descripción del proyecto:
 
 Es una pagina web en donde se realizara compras en linea, el cual usuario tendra una interfaz simple el cual podra realizar las acciones de compra de manera facil y sin problemas con total seguridad
