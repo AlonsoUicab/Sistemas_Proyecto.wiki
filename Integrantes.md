@@ -3,6 +3,7 @@ En este apartado describiremos un poco más sobre los integrantes de este proyec
 Integrantes:
 
 Alonso Martín Uicab Pino
+
 Edad: 21 años.
 Ocupación: Estudiante.
 Ciudad: Campeche.
@@ -11,6 +12,7 @@ Objetivos y Motivaciones: Tener un trabajo estable y poder vivir establemente po
 Un día normal en la vida de: Levantarse, desayunar, tomar sus clases online, hacer tareas, almorzar, entretenerse para no estresarse y por último dormir.
 
 Christopher Raúl Segovia Alvarado
+
 Ciudad: Campeche.
 Edad: 21 años.
 Ocupación: Estudiante.
@@ -19,6 +21,7 @@ Objetivos y Motivaciones: Sacar el negocio familiar adelante.
 Un día normal en la vida de: Levantarse, desayunar, tomar sus clases online, hacer tareas, almorzar, entretenerse para no estresarse y por último dormir.
 
 Joshua Josué Rivera Escalante
+
 Ciudad: Campeche.
 Edad: 22 años.
 Ocupación: Estudiante.
@@ -27,6 +30,7 @@ Objetivos y Motivaciones: Familia y Dinero, Superarse día a día.
 Un día normal en la vida de: Levantarse, desayunar, tomar sus clases online, hacer tareas, almorzar, entretenerse para no estresarse y por último dormir.
 
 Luis Fernando Salomón Orosco
+
 Ciudad: Campeche. 
 Edad: 21 años.
 Ocupación: Estudiante.
