@@ -1,10 +1,11 @@
 # Conclusión
 
 ## Conclusión de Alonso Uicab:
+La materia de sistemas II, el aprendizaje que me dejo fue el como desarrollar un proyecto de software partiendo desde cero y como siguiendo algunos pasos podemos llegar a realizar una buena documentación del proyecto, como también desarrollar técnicas que no servirá para planificar de mejor forma algunas ideas que podamos realizar en el futuro, así mismo el colaborar en equipo y las ventajas y desventajas que estás trae. 
 
 
 ## Conclusión Christopher Segovia:
-creo que en esta materia he aprendido muchas cosas útiles relacionadas a diversas cosas, ya sea programación o cosas mas generalizadas con respecto a la planeacion y documentación sobre proyectos, así como la utilidad que esto tiene a lo largo del tiempo de vida del proyecto mismo, esto facilita cosas como revisión y depuración por mencionar algunos puntos.
+Creo que en esta materia he aprendido muchas cosas útiles relacionadas a diversas cosas, ya sea programación o cosas mas generalizadas con respecto a la planeación y documentación sobre proyectos, así como la utilidad que esto tiene a lo largo del tiempo de vida del proyecto mismo, esto facilita cosas como revisión y depuración por mencionar algunos puntos.
 
 
 ## Conclusión Joshua Rivera:
